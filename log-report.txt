@@ -1,0 +1,54 @@
+===== LOG REPORT - Fri Dec 18 22:15:45 UTC 2026 =====
+
+--- FAILED LOGIN ATTEMPTS ---
+
+--- SSH LOGIN ACTIVITY ---
+2026-12-18T16:30:52.137426+00:00 ip-10-0-0-96 sshd-session[1151]: Accepted publickey for ubuntu from 106.222.208.121 port 7418 ssh2: RSA SHA256:9WJaI1c7PU8ux3mie2dbswss9SbeOBTgSyTDe9MQllY
+2026-12-18T16:52:59.200436+00:00 ip-10-0-0-96 sshd-session[1012]: Accepted publickey for ubuntu from 106.222.208.121 port 21889 ssh2: RSA SHA256:9WJaI1c7PU8ux3mie2dbswss9SbeOBTgSyTDe9MQllY
+2026-12-18T18:05:53.182608+00:00 ip-10-0-0-96 sshd-session[2595]: Accepted publickey for ubuntu from 106.222.208.121 port 18731 ssh2: RSA SHA256:9WJaI1c7PU8ux3mie2dbswss9SbeOBTgSyTDe9MQllY
+2026-12-18T21:07:05.009825+00:00 ip-10-0-0-96 sshd-session[3021]: Accepted publickey for ubuntu from 106.222.208.121 port 14590 ssh2: RSA SHA256:9WJaI1c7PU8ux3mie2dbswss9SbeOBTgSyTDe9MQllY
+2026-12-18T22:15:45.576203+00:00 ip-10-0-0-96 sudo: ubuntu : TTY=/dev/pts/0 ; PWD=/home/ubuntu/DevOps-Fundamentals-Project ; USER=root ; COMMAND=/usr/bin/grep Accepted /var/log/auth.log
+
+--- SYSTEM ERRORS ---
+Dec 18 17:54:55 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.111:4460 (ntp-bootstrap.ubuntu.com) timed out
+Dec 18 17:54:55 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.123:4460 (2.ntp.ubuntu.com) timed out
+Dec 18 17:54:55 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.113:4460 (4.ntp.ubuntu.com) timed out
+Dec 18 17:54:55 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.122:4460 (1.ntp.ubuntu.com) timed out
+Dec 18 18:42:10 ip-10-0-0-96 systemd[1]: Failed to start fwupd-refresh.service - Refresh fwupd metadata and update motd.
+Dec 18 19:03:28 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.112:4460 (3.ntp.ubuntu.com) timed out
+Dec 18 19:03:28 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.121:4460 (ntp-bootstrap.ubuntu.com) timed out
+Dec 18 19:03:28 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.111:4460 (ntp-bootstrap.ubuntu.com) timed out
+Dec 18 19:03:28 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.123:4460 (2.ntp.ubuntu.com) timed out
+Dec 18 19:03:29 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.113:4460 (4.ntp.ubuntu.com) timed out
+Dec 18 19:03:29 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.122:4460 (1.ntp.ubuntu.com) timed out
+Dec 18 19:12:31 ip-10-0-0-96 systemd[1]: Failed to start fwupd-refresh.service - Refresh fwupd metadata and update motd.
+Dec 18 20:07:09 ip-10-0-0-96 systemd[1]: Failed to start fwupd-refresh.service - Refresh fwupd metadata and update motd.
+Dec 18 21:20:16 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.111:4460 (ntp-bootstrap.ubuntu.com) timed out
+Dec 18 21:20:17 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.123:4460 (2.ntp.ubuntu.com) timed out
+Dec 18 21:20:17 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.113:4460 (4.ntp.ubuntu.com) timed out
+Dec 18 21:20:17 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.122:4460 (1.ntp.ubuntu.com) timed out
+Dec 18 21:20:18 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.112:4460 (3.ntp.ubuntu.com) timed out
+Dec 18 21:20:18 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.121:4460 (ntp-bootstrap.ubuntu.com) timed out
+Dec 18 21:53:02 ip-10-0-0-96 systemd[1]: Failed to start fwupd-refresh.service - Refresh fwupd metadata and update motd.
+
+--- WARNING MESSAGES ---
+Dec 18 19:03:28 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.121:4460 (ntp-bootstrap.ubuntu.com) timed out
+Dec 18 19:03:28 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.111:4460 (ntp-bootstrap.ubuntu.com) timed out
+Dec 18 19:03:28 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.123:4460 (2.ntp.ubuntu.com) timed out
+Dec 18 19:03:29 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.113:4460 (4.ntp.ubuntu.com) timed out
+Dec 18 19:03:29 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.122:4460 (1.ntp.ubuntu.com) timed out
+Dec 18 19:12:31 ip-10-0-0-96 systemd[1]: fwupd-refresh.service: Failed with result 'exit-code'.
+Dec 18 19:12:31 ip-10-0-0-96 systemd[1]: Failed to start fwupd-refresh.service - Refresh fwupd metadata and update motd.
+Dec 18 19:15:34 ip-10-0-0-96 kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 11 times, consider switching to WQ_UNBOUND
+Dec 18 20:07:09 ip-10-0-0-96 systemd[1]: fwupd-refresh.service: Failed with result 'exit-code'.
+Dec 18 20:07:09 ip-10-0-0-96 systemd[1]: Failed to start fwupd-refresh.service - Refresh fwupd metadata and update motd.
+Dec 18 21:13:58 ip-10-0-0-96 kernel: workqueue: drm_fb_helper_damage_work hogged CPU for >10000us 19 times, consider switching to WQ_UNBOUND
+Dec 18 21:20:16 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.111:4460 (ntp-bootstrap.ubuntu.com) timed out
+Dec 18 21:20:17 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.123:4460 (2.ntp.ubuntu.com) timed out
+Dec 18 21:20:17 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.113:4460 (4.ntp.ubuntu.com) timed out
+Dec 18 21:20:17 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.122:4460 (1.ntp.ubuntu.com) timed out
+Dec 18 21:20:18 ip-10-0-0-96 chronyd[689]: NTS-KE session with 91.189.91.112:4460 (3.ntp.ubuntu.com) timed out
+Dec 18 21:20:18 ip-10-0-0-96 chronyd[689]: NTS-KE session with 185.125.190.121:4460 (ntp-bootstrap.ubuntu.com) timed out
+Dec 18 21:23:59 ip-10-0-0-96 kernel: workqueue: psi_avgs_work hogged CPU for >10000us 4 times, consider switching to WQ_UNBOUND
+Dec 18 21:53:02 ip-10-0-0-96 systemd[1]: fwupd-refresh.service: Failed with result 'exit-code'.
+Dec 18 21:53:02 ip-10-0-0-96 systemd[1]: Failed to start fwupd-refresh.service - Refresh fwupd metadata and update motd.
